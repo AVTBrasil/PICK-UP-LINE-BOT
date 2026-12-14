@@ -1,0 +1,4278 @@
+[
+  {
+    "texto":"romantica",
+    "categoria":null
+  },
+  {
+    "texto":"romântica",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma romantica",
+    "categoria":null
+  },
+  {
+    "texto":"quero algo fofo",
+    "categoria":null
+  },
+  {
+    "texto":"to apaixonado manda uma bonita",
+    "categoria":null
+  },
+  {
+    "texto":"algo pra conquistar a crush",
+    "categoria":null
+  },
+  {
+    "texto":"uma cantada fofa e carinhosa",
+    "categoria":null
+  },
+  {
+    "texto":"quero impressionar ela com amor",
+    "categoria":null
+  },
+  {
+    "texto":"fala algo romantico pra ela",
+    "categoria":null
+  },
+  {
+    "texto":"uma mais doce e apaixonada",
+    "categoria":null
+  },
+  {
+    "texto":"me da uma de amor",
+    "categoria":null
+  },
+  {
+    "texto":"cantada romantica por favor",
+    "categoria":null
+  },
+  {
+    "texto":"engracada",
+    "categoria":null
+  },
+  {
+    "texto":"engraçada",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma engracada",
+    "categoria":null
+  },
+  {
+    "texto":"quero rir",
+    "categoria":null
+  },
+  {
+    "texto":"algo divertido e leve",
+    "categoria":null
+  },
+  {
+    "texto":"faz ela dar risada",
+    "categoria":null
+  },
+  {
+    "texto":"uma de humor",
+    "categoria":null
+  },
+  {
+    "texto":"quero uma piada cantada",
+    "categoria":null
+  },
+  {
+    "texto":"algo bem humorado",
+    "categoria":null
+  },
+  {
+    "texto":"uma pra quebrar o gelo rindo",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma zoeira leve",
+    "categoria":null
+  },
+  {
+    "texto":"cantada engracada",
+    "categoria":null
+  },
+  {
+    "texto":"nerd",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma nerd",
+    "categoria":null
+  },
+  {
+    "texto":"algo de programacao",
+    "categoria":null
+  },
+  {
+    "texto":"ela gosta de ti e codigo",
+    "categoria":null
+  },
+  {
+    "texto":"uma de computacao",
+    "categoria":null
+  },
+  {
+    "texto":"manda algo geek",
+    "categoria":null
+  },
+  {
+    "texto":"cantada de jogos e videogame",
+    "categoria":null
+  },
+  {
+    "texto":"algo de fisica ou matematica",
+    "categoria":null
+  },
+  {
+    "texto":"uma pra desenvolvedor",
+    "categoria":null
+  },
+  {
+    "texto":"ela curte tecnologia e python",
+    "categoria":null
+  },
+  {
+    "texto":"cantada de ciencia ou universo",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma inteligente de nerd",
+    "categoria":null
+  },
+  {
+    "texto":"vergonhosa",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma vergonhosa",
+    "categoria":null
+  },
+  {
+    "texto":"uma bem brega",
+    "categoria":null
+  },
+  {
+    "texto":"nivel pedreiro",
+    "categoria":null
+  },
+  {
+    "texto":"cantada podre",
+    "categoria":null
+  },
+  {
+    "texto":"vergonha alheia",
+    "categoria":null
+  },
+  {
+    "texto":"manda a pior que tiver",
+    "categoria":null
+  },
+  {
+    "texto":"uma bem tosca e cafona",
+    "categoria":null
+  },
+  {
+    "texto":"estilo tiozao do pave",
+    "categoria":null
+  },
+  {
+    "texto":"manda uma absurda de ruim",
+    "categoria":null
+  },
+  {
+    "texto":"uma bem sem nocao",
+    "categoria":null
+  },
+  {
+    "texto":"quero passar vergonha",
+    "categoria":null
+  },
+  {
+    "texto":"outra",
+    "categoria":null
+  },
+  {
+    "texto":"mais uma",
+    "categoria":null
+  },
+  {
+    "texto":"manda outra",
+    "categoria":null
+  },
+  {
+    "texto":"de novo",
+    "categoria":null
+  },
+  {
+    "texto":"repete",
+    "categoria":null
+  },
+  {
+    "texto":"manda mais",
+    "categoria":null
+  },
+  {
+    "texto":"quero outra",
+    "categoria":null
+  },
+  {
+    "texto":"proxima",
+    "categoria":null
+  },
+  {
+    "texto":"outra dessa",
+    "categoria":null
+  },
+  {
+    "texto":"mais uma igual",
+    "categoria":null
+  },
+  {
+    "texto":"manda mais uma",
+    "categoria":null
+  },
+  {
+    "texto":"continua",
+    "categoria":null
+  },
+  {
+    "texto":"oi",
+    "categoria":null
+  },
+  {
+    "texto":"ola",
+    "categoria":null
+  },
+  {
+    "texto":"eae",
+    "categoria":null
+  },
+  {
+    "texto":"opa",
+    "categoria":null
+  },
+  {
+    "texto":"bom dia",
+    "categoria":null
+  },
+  {
+    "texto":"boa tarde",
+    "categoria":null
+  },
+  {
+    "texto":"boa noite",
+    "categoria":null
+  },
+  {
+    "texto":"fala ai",
+    "categoria":null
+  },
+  {
+    "texto":"e ai bot",
+    "categoria":null
+  },
+  {
+    "texto":"salve",
+    "categoria":null
+  },
+  {
+    "texto":"tudo bem",
+    "categoria":null
+  },
+  {
+    "texto":"comecar",
+    "categoria":null
+  },
+  {
+    "texto":"sair",
+    "categoria":null
+  },
+  {
+    "texto":"quit",
+    "categoria":null
+  },
+  {
+    "texto":"pare",
+    "categoria":null
+  },
+  {
+    "texto":"para",
+    "categoria":null
+  },
+  {
+    "texto":"chega",
+    "categoria":null
+  },
+  {
+    "texto":"tchau",
+    "categoria":null
+  },
+  {
+    "texto":"ate mais",
+    "categoria":null
+  },
+  {
+    "texto":"falou",
+    "categoria":null
+  },
+  {
+    "texto":"encerrar",
+    "categoria":null
+  },
+  {
+    "texto":"fechar",
+    "categoria":null
+  },
+  {
+    "texto":"adeus",
+    "categoria":null
+  },
+  {
+    "texto":"valeu por hoje",
+    "categoria":null
+  },
+  {
+    "texto":"kkk",
+    "categoria":null
+  },
+  {
+    "texto":"muito boa",
+    "categoria":null
+  },
+  {
+    "texto":"adorei",
+    "categoria":null
+  },
+  {
+    "texto":"amei",
+    "categoria":null
+  },
+  {
+    "texto":"boa demais",
+    "categoria":null
+  },
+  {
+    "texto":"essa foi boa",
+    "categoria":null
+  },
+  {
+    "texto":"genial",
+    "categoria":null
+  },
+  {
+    "texto":"ri muito",
+    "categoria":null
+  },
+  {
+    "texto":"mandou bem",
+    "categoria":null
+  },
+  {
+    "texto":"gostei dessa",
+    "categoria":null
+  },
+  {
+    "texto":"top demais",
+    "categoria":null
+  },
+  {
+    "texto":"sensacional",
+    "categoria":null
+  },
+  {
+    "texto":"credo",
+    "categoria":null
+  },
+  {
+    "texto":"horrivel",
+    "categoria":null
+  },
+  {
+    "texto":"pessima",
+    "categoria":null
+  },
+  {
+    "texto":"que lixo",
+    "categoria":null
+  },
+  {
+    "texto":"sem graca",
+    "categoria":null
+  },
+  {
+    "texto":"nao gostei",
+    "categoria":null
+  },
+  {
+    "texto":"ruim demais",
+    "categoria":null
+  },
+  {
+    "texto":"eca",
+    "categoria":null
+  },
+  {
+    "texto":"meu deus que horror",
+    "categoria":null
+  },
+  {
+    "texto":"para com isso",
+    "categoria":null
+  },
+  {
+    "texto":"que bosta",
+    "categoria":null
+  },
+  {
+    "texto":"nota zero",
+    "categoria":null
+  },
+  {
+    "texto":"essa foi horrivel",
+    "categoria":null
+  },
+  {
+    "texto":"essa foi pessima",
+    "categoria":null
+  },
+  {
+    "texto":"essa foi ruim",
+    "categoria":null
+  },
+  {
+    "texto":"Gosto de conversar com você porque até os dias comuns ficam especiais.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não sei explicar direito, mas tem alguma coisa em você que me faz querer ficar por perto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher um lugar para estar agora, seria ao seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem gente que chega de repente e muda a maneira como a gente enxerga o mundo. Você é assim.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Adoro quando seu nome aparece na minha tela.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Entre tantas coisas boas que poderiam acontecer no meu dia, encontrar você seria uma das melhores.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria ter mais motivos para te encontrar, mas acho que você já é motivo suficiente.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu jeito de ver o mundo é uma das coisas que mais gosto em você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se carinho pudesse ser enviado por mensagem, você receberia o meu todos os dias.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não preciso de um dia perfeito, só de alguns momentos bons com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Às vezes me pego sorrindo sozinho só de lembrar das nossas conversas.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quero conhecer cada detalhe das suas histórias, até aquelas que você já contou mil vezes.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você faz até o silêncio parecer uma boa companhia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se a vida fosse um livro, eu gostaria que você aparecesse em vários capítulos.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma tranquilidade boa em saber que posso conversar com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não sei o que o futuro reserva, mas adoraria descobrir algumas coisas ao seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu sorriso tem um jeito especial de melhorar qualquer momento.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu poderia passar horas ouvindo você falar sobre as coisas que ama.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto da pessoa que me torno quando estou perto de você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se pudesse guardar um momento de hoje, escolheria aquele em que conversei com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não quero prometer o mundo, só quero fazer parte dos seus melhores dias.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem algo muito bonito na maneira como você transforma pequenos momentos em lembranças.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto de você sem precisar encontrar uma explicação complicada para isso.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Que sorte a minha ter cruzado seu caminho.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse repetir algum dia, escolheria um daqueles em que estivemos juntos.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria ser a pessoa com quem você compartilha suas notícias boas e seus dias difíceis.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu jeito espontâneo é uma das coisas que tornam você tão especial.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não existe pressa quando a companhia é tão boa quanto a sua.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Adoraria descobrir novos lugares, comidas e histórias com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quando estou com você, tenho vontade de esquecer um pouco a correria do mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem um espaço especial nos meus pensamentos, mesmo quando está longe.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto das nossas conversas, mas gosto ainda mais da possibilidade de viver novas histórias com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se existe uma coisa que eu não me canso de fazer, é encontrar motivos para falar com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria que você soubesse o quanto sua presença faz diferença nos meus dias.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Até uma caminhada sem destino parece interessante quando é com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Acho bonito quando duas pessoas se encontram e simplesmente gostam de estar juntas.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não preciso de grandes acontecimentos para ser feliz, às vezes uma conversa sua já basta.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quero conhecer seus sonhos e torcer por cada um deles.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem dias em que tudo o que eu queria era dividir um café e uma boa conversa com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você é uma daquelas pessoas que dá vontade de conhecer cada vez mais.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu tivesse que escolher uma companhia para ver o pôr do sol, escolheria você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de como você consegue tornar uma conversa simples em algo que quero guardar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Espero que a vida me dê muitas oportunidades de fazer você sorrir.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não sei se acredito em destino, mas gostei bastante do acaso que me apresentou você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria ter a oportunidade de fazer parte das suas lembranças favoritas.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem uma maneira única de deixar tudo um pouco mais leve.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Meu programa favorito seria passar uma tarde inteira conversando com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não importa muito o que vamos fazer, desde que a gente possa aproveitar junto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"É curioso como alguém pode se tornar tão importante sem fazer esforço algum.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher uma mensagem para receber toda manhã, seria um bom dia seu.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quero ser alguém que acrescenta coisas boas à sua vida, assim como você acrescenta à minha.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma beleza especial em gostar de alguém e poder demonstrar isso sem medo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Adoro descobrir coisas novas sobre você, mesmo as mais simples.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seus planos para o futuro parecem ainda mais interessantes quando imagino que posso fazer parte deles.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria que soubesse que sempre existe um lugar para você nas minhas melhores lembranças.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"A vida já tem complicações suficientes. Gostar de você é uma das partes mais simples dela.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher uma tradição para criar, seria encontrar você sempre que possível.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me faz acreditar que algumas conexões realmente valem a pena.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quero dividir com você desde as grandes conquistas até as pequenas alegrias do cotidiano.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Entre tantas pessoas que conheci, você é uma das que mais despertaram minha vontade de ficar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você trabalha com jardinagem? Porque acabou de plantar um sorriso no meu rosto.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é café? Porque meu dia só começa de verdade quando encontro você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tem algum GPS aí? Porque comecei a conversar com você e esqueci completamente o caminho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é feriado? Porque só de pensar em você já fico feliz.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou fotógrafo, mas já consigo imaginar uma foto nossa muito boa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de pizza? Porque eu adoraria dividir uma com você, mas prometo não discutir sobre a borda.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu coração não é banco, mas parece que você acabou de fazer um depósito de felicidade.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é Wi-Fi? Porque senti uma conexão assim que chegou perto.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se simpatia fosse moeda, você já teria comprado a cidade inteira.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de café sem açúcar? Porque nossa conversa já está doce o suficiente.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu estava procurando uma desculpa para sorrir, mas você apareceu e resolveu o problema.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é boleto pago? Porque trouxe uma paz que eu não sentia fazia tempo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou meteorologista, mas acho que está rolando uma previsão de química entre nós.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é domingo de manhã? Porque dá vontade de ficar mais um pouquinho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se conversa boa desse dinheiro, a gente já estaria aposentado.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de música? Porque nossa conversa está no tom certo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou entregador, mas trouxe uma proposta: que tal um encontro?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é promoção de supermercado? Porque apareceu e melhorou meu dia inteiro.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um aplicativo, você seria minha atualização favorita.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você acredita em amor à primeira vista ou preciso passar aqui de novo?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Acho que meu calendário está com defeito, porque toda vez que te vejo parece dia especial.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é uma boa notícia? Porque eu estava precisando muito de uma dessas.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou cozinheiro, mas acho que nós dois daríamos uma receita interessante.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de viagem? Porque estou pensando em marcar um destino com você: um restaurante.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Minha bateria estava em 1%, mas conversar com você deu uma carga de 100%.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é sinal verde? Porque perto de você só tenho vontade de avançar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sei se você acredita em coincidências, mas meu interesse por você não parece ser uma.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é sobremesa? Porque sempre quero deixar um espaço para você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia contar uma piada, mas acho que já encontrei a melhor parte do meu dia.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é uma rede de descanso? Porque só de imaginar um tempo com você já relaxo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se beleza fosse imposto, você estaria devendo explicações à Receita Federal.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é chuva no sertão? Porque sua chegada é motivo de comemoração.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou mecânico, mas acho que você acabou de acelerar meu coração.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é feira livre? Porque encontrei tudo de bom num só lugar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu despertador toca todo dia, mas só sua mensagem consegue me fazer acordar sorrindo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de matemática? Porque estou tentando calcular como alguém pode ser tão interessante.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um cachorro, abanaria o rabo toda vez que você chegasse.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um bom livro? Porque comecei a conversar com você e não quero chegar ao fim.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou advogado, mas tenho argumentos fortes para te convidar para sair.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é uma segunda-feira cancelada? Porque acabou de melhorar minha semana.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a vida fosse um restaurante, você seria o prato que eu pediria sem olhar o cardápio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de futebol? Porque quando aparece, meu coração já começa a comemorar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou mágico, mas posso tentar fazer um encontro acontecer.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é uma tomada? Porque estou procurando uma conexão faz tempo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu senso de direção é péssimo, mas tenho certeza de que conversar com você foi o caminho certo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um pix recebido? Porque apareceu numa hora muito boa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou padeiro, mas acho que a gente combina como pão com manteiga.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a simpatia fosse esporte olímpico, você já estaria no pódio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é uma boa série? Porque estou procurando um motivo para passar mais tempo com você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou astrólogo, mas tenho certeza de que nossos horários combinam para um café.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você gosta de economia? Porque meu interesse por você só aumenta e não tem inflação que explique.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um guarda-chuva? Porque chegou justamente quando eu precisava de uma companhia.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou carteiro, mas adoraria entregar pessoalmente um convite para sair.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um bom meme? Porque toda vez que lembro de você, começo a rir sozinho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a gente fosse uma dupla sertaneja, já teria até nome: Os Quase Namorados.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um feriado prolongado? Porque eu não queria que nosso tempo juntos acabasse.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não entendo de astrologia, mas acho que nossos signos deveriam marcar um encontro.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um bom negócio? Porque estou interessado e não quero perder a oportunidade.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu ganhasse um real por cada vez que pensei em você, já teria dinheiro para pagar nosso primeiro encontro.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é Python? Porque meu coração executa uma nova função quando te vê.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse uma variável, eu nunca deixaria seu valor ser nulo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Nosso encontro parece um algoritmo eficiente: simples, direto e com um ótimo resultado.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu commit favorito, porque melhorou tudo desde que chegou ao projeto.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se meu coração fosse um banco de dados, você teria acesso exclusivo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Acho que existe uma conexão entre nós que nem o Wireshark consegue explicar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma função recursiva? Porque meus pensamentos sempre acabam voltando para você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não preciso de inteligência artificial para saber que quero conversar com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu fosse um compilador, transformaria qualquer oportunidade em um encontro com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é o meu resultado esperado em todos os testes de felicidade.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Entre todas as possibilidades do universo, gostei bastante da probabilidade de conhecer você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma matriz invertível? Porque parece que consegue transformar meu mundo inteiro.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se nossa história fosse um repositório, eu gostaria de contribuir com vários commits.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu coração entrou em loop infinito desde que começamos a conversar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu parâmetro favorito, porque muda completamente o resultado da função.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Acho que encontrei a solução ótima para o problema de escolher uma boa companhia.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma API bem documentada? Porque conversar com você é muito fácil de entender.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a vida fosse um RPG, eu colocaria todos os meus pontos de habilidade em conhecer você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você desbloqueou uma conquista que eu nem sabia que existia: vontade de conversar o dia inteiro.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Nem o algoritmo de Dijkstra encontraria um caminho mais interessante do que o que leva até você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu caso de teste favorito, porque sempre consegue provocar uma reação positiva.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se fôssemos duas estrelas, nossa interação gravitacional seria digna de estudo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu interesse por você é diretamente proporcional ao tempo que passamos conversando.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é o ponto fixo que minha função estava procurando.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se nosso relacionamento fosse um grafo, eu gostaria de manter uma aresta direta entre nós.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma consulta SQL? Porque quero passar mais tempo fazendo SELECT com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu coração não precisa de overclock para acelerar quando você aparece.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é um bug positivo? Porque mudou meu comportamento de um jeito inesperado.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a felicidade fosse uma variável, seu nome seria o valor inicial.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma estrela de nêutrons? Porque sua presença tem uma densidade impressionante de coisas boas.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A teoria dos conjuntos explica muita coisa, mas ainda não explica como você entrou tão facilmente no meu conjunto de pessoas favoritas.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu tivesse que escolher entre você e reiniciar o computador, provavelmente escolheria você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu melhor resultado de busca, mesmo sem eu ter digitado nada.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Acho que nosso encontro seria um experimento científico com grandes chances de dar certo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma equação elegante: quanto mais penso, mais bonita fica a solução.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se minha vida fosse um jogo, conhecer você seria uma missão principal.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu número primo favorito, porque é única e não se divide facilmente.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Acho que meu coração está usando aprendizado de máquina, porque aprendeu rapidinho a gostar de você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se nossa conversa fosse uma rede neural, eu diria que estamos encontrando bons pesos e conexões.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma constante matemática? Porque não consigo imaginar essa equação sem você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu processador pode ter vários núcleos, mas todos parecem ocupados pensando em você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu fosse um personagem de Minecraft, gastaria meus diamantes para construir algo com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu checkpoint favorito, porque sempre quero voltar para esse momento.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Entre um algoritmo guloso e uma solução dinâmica, eu escolheria qualquer caminho que me aproximasse de você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma distribuição normal? Porque parece que tudo fica mais equilibrado quando estamos juntos.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se nosso carinho fosse um sistema distribuído, estaria replicado em todos os meus pensamentos.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é um arquivo sem erros de leitura? Porque gosto de descobrir cada detalhe seu.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu coração fez um merge com o seu e espero que não apareçam conflitos.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu fosse um Pokémon, escolheria aprender o movimento Aproximação só para chegar perto de você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma hipótese científica? Porque quero passar muito tempo tentando entender você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Nem a complexidade O(1) explica a rapidez com que você chamou minha atenção.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma porta lógica AND? Porque para mim a combinação perfeita exige nós dois.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu pudesse fazer um backup de alguma coisa, escolheria nossas melhores conversas.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é meu servidor favorito, porque sempre quero estabelecer uma conexão.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Acho que nossa compatibilidade passou em todos os testes unitários.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma variável global? Porque aparece em praticamente todos os meus pensamentos.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o universo fosse uma simulação, conhecer você seria um dos melhores eventos programados.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é um portal do Nether? Porque desde que apareceu, quero explorar um mundo novo com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Minha função objetivo acabou de encontrar um novo máximo: passar mais tempo com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é um lápis? Porque eu queria apontar para você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Seu pai é padeiro? Porque você é uma graça de pão.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você gosta de matemática? Porque eu queria ser o seu zero à esquerda.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma tomada? Porque eu queria ser seu plugue.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma nuvem? Porque estou nas alturas quando te vejo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um calendário? Porque quero marcar um encontro com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você fosse uma fruta, seria uma uva. Porque eu ia gostar de você de graça.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um elevador? Porque meu interesse por você está subindo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um ventilador? Porque mexeu com meus sentimentos e ainda fez vento.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Seu nome é Google? Porque você tem tudo o que eu procuro.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma régua? Porque mede o tamanho da minha felicidade.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma borracha? Porque apagou minha vergonha de tentar essa cantada.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um relógio? Porque toda hora eu penso em você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma escada? Porque quero subir na vida ao seu lado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um lápis de cor? Porque colore meu dia, mesmo sem ser amarelo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma geladeira? Porque quando chega perto, eu fico todo congelado de nervoso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um dicionário? Porque dá significado à minha existência.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um semáforo? Porque eu paro toda vez que te vejo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma calculadora? Porque eu conto os minutos para te ver.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma cadeira? Porque eu queria sentar e conversar com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um ventilador de teto? Porque gira meus pensamentos.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma lâmpada? Porque acendeu uma ideia na minha cabeça: sair com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um chinelo? Porque eu não consigo andar sem pensar em você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um guarda-roupa? Porque quero guardar você no meu coração.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma escova de dentes? Porque queria começar e terminar o dia com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um ônibus? Porque eu estava esperando uma oportunidade de chegar perto.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma porta? Porque abriu meu coração.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um prato? Porque eu queria fazer parte da sua refeição.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma janela? Porque abriu uma vista para novas possibilidades.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma caneta? Porque escreveu seu nome na minha memória.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um guarda-chuva? Porque quero ficar debaixo da sua proteção contra a solidão.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma pipoca? Porque fez meu coração pular.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma bicicleta? Porque quero pedalar junto com você até o pôr do sol.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma borboleta? Porque deixou meu estômago cheio de borboletas também.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma bateria? Porque sem você minha energia acaba.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um teclado? Porque tem todas as teclas para abrir meu coração.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um sabonete? Porque deixou minha vida mais cheirosa de felicidade.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um lápis? Porque eu queria desenhar nosso futuro, mas não sei desenhar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma televisão? Porque eu passaria horas olhando para você, mesmo sem controle remoto.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma meia? Porque sinto que falta um par na minha vida.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um ventilador portátil? Porque mexeu comigo até sem estar ligado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma escova de cabelo? Porque deixou meus pensamentos todos embaraçados.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma moeda? Porque eu daria a cara para te conhecer.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma porta automática? Porque meu coração abre sozinho quando você chega.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma panela de pressão? Porque está deixando meu coração no limite.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um controle remoto? Porque mudou completamente o canal dos meus pensamentos.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma escada rolante? Porque meus sentimentos estão subindo sem eu fazer esforço.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um pacote de biscoito? Porque eu queria dividir você, mas acho que não consigo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma calculadora científica? Porque não consigo entender a fórmula do seu charme.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um despertador? Porque acordou um sentimento que estava dormindo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um lápis sem ponta? Porque me deixou sem palavras.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma tomada de três pinos? Porque não sei como me encaixar, mas quero tentar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um ventilador de mesa? Porque quando aparece, meus pensamentos começam a girar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma impressora? Porque queria imprimir um convite para sair com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um caderno? Porque quero escrever muitas histórias ao seu lado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um semáforo quebrado? Porque não consigo decidir se paro ou avanço quando te vejo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é um cabo USB? Porque quero encontrar a conexão certa com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma borracha escolar? Porque apagou todas as outras cantadas que eu tinha preparado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma caixa de ferramentas? Porque tem tudo o que falta para consertar meu dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma calculadora de bolso? Porque ocupa pouco espaço, mas está sempre nos meus cálculos.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Desde o momento em que te vi, tudo ao redor ficou mais leve.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você trouxe uma calma que eu nem sabia que precisava.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem um jeito seu de olhar que me faz querer ficar por perto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto de como o mundo parece mais simples quando você está por aqui.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher um momento pra repetir, seria qualquer um ao seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem uma presença que acalma sem precisar de esforço.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico pensando em como seria bom te encontrar com mais frequência.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem algo em você que me faz querer cuidar dos detalhes do dia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu me sinto mais inteiro quando a gente conversa.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você chegou e o silêncio deixou de ser vazio.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto da forma como você existe sem tentar impressionar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se o tempo parasse um pouco, eu escolhia passar ele com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me lembra que ainda existe delicadeza no mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu não preciso de muito pra ficar bem, só da sua companhia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma doçura em você que não pede atenção, só se faz notar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quando você sorri, eu esqueço o que estava preocupado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto de imaginar os dias ficando melhores só porque você está neles.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem um jeito de fazer as coisas simples parecerem especiais.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico contente só de saber que posso te encontrar de novo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse guardar um sentimento, seria esse de estar perto de você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me faz querer ser mais paciente com o mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma quietude boa em ficar ao seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu admiro como você carrega leveza sem esforço.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de pensar que nossos caminhos se cruzaram por um motivo simples e bom.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você torna os momentos ordinários um pouco mais brilhantes.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu me sinto em casa quando a conversa flui com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem algo de sincero no seu olhar que me desarma.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu tivesse que escolher uma pessoa pra dividir o silêncio, seria você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me ensina, sem querer, que afeto não precisa ser barulhento.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto da forma como você existe no meu dia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Desde que te conheci, as manhãs parecem ter mais sentido.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem uma presença que não precisa de palavras pra ser sentida.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico feliz só de saber que posso te ver de novo em breve.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma paz estranha e boa em estar perto de você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu me pego sorrindo sem motivo depois que a gente conversa.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me faz querer cuidar melhor das coisas pequenas.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se o mundo fosse um pouco mais lento, eu passaria esse tempo extra com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de como você torna o comum em algo que vale a pena notar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você chegou e eu senti que faltava exatamente isso.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu admiro a forma sincera como você se mostra.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem um aconchego em imaginar os próximos encontros com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me lembra que carinho ainda existe de forma simples.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto de ficar por perto sem precisar justificar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher um sentimento pra guardar, seria esse.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você faz o dia parecer mais acolhedor só por estar nele.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico pensando em como é bom ter você como parte da minha rotina.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma beleza quieta em tudo que você faz.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu me sinto mais presente quando estamos juntos.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me ensina, sem esforço, a valorizar o agora.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto da forma como o silêncio fica confortável ao seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Desde que te vi, o mundo ganhou um tom mais suave.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem um jeito de fazer as pessoas se sentirem vistas.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu prefiro os momentos simples se forem com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem algo em você que me faz querer voltar sempre.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico contente só de saber que nossos caminhos se cruzaram.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me faz acreditar que ainda existe delicadeza de verdade.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto de imaginar os próximos dias com um pouco mais de você neles.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse pedir um desejo discreto, seria te encontrar com mais frequência.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você torna o ordinário em algo que vale a pena lembrar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma sinceridade no seu jeito que me faz querer ficar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se você fosse um código, eu passaria a noite depurando só pra te entender melhor.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te chamar de Wi-Fi, mas aí todo mundo ia querer se conectar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser café, porque depois de te ver eu fico acordado pensando.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a vida fosse um elevador, eu apertava o botão de emergência só pra ficar mais tempo com você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou bom de matemática, mas sei que um mais um dá a gente.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo notificação importante: eu paro tudo pra te dar atenção.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um app, você seria a atualização que eu tava precisando.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te oferecer um doce, mas você já parece ser o motivo do meu sorriso.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ter um ímã escondido, porque eu fico sendo puxado pra perto.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se conversa boa fosse combustível, a gente andava o dia inteiro.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não entendo de astrologia, mas você claramente é o meu tipo de constelação.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele meme que eu salvo e mando pra todo mundo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um GPS, eu recalcularia a rota só pra passar por você de novo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te chamar de sol, mas aí o dia inteiro ficaria te seguindo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um bug, porque bagunçou toda a minha lógica.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a gente fosse um duo de jogo, eu escolhia você sem nem olhar as estatísticas.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou bom de rima, mas com você até o silêncio combina.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele café da manhã que resolve o dia inteiro.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um algoritmo, você seria a variável que eu não consigo ignorar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te oferecer um guarda-chuva, mas você já parece iluminar até a chuva.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um bookmark, porque eu sempre volto pra você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a conversa fosse um podcast, eu colocaria no modo automático pra não perder nada.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não entendo de moda, mas você combina com qualquer momento.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele carregador que funciona de primeira.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um filtro de Instagram, eu deixaria o mundo mais colorido só perto de você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te chamar de playlist favorita, mas aí todo mundo ia querer ouvir.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um atalho de teclado, porque facilita tudo quando aparece.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a gente fosse um meme, seria daqueles que ficam salvos pra sempre.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou bom de cozinha, mas com você até o café fica melhor.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele wifi de shopping: todo mundo quer se conectar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um emoji, seria o de coração só de te ver.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te oferecer um mapa, mas você já parece saber o caminho do meu interesse.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um save point, porque eu quero voltar sempre pra esse momento.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a conversa fosse um jogo, eu ficava no modo história só pra não acabar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não entendo de física, mas a atração aqui tá clara.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele livro que eu não consigo largar no meio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um despertador, eu tocava mais cedo só pra ter mais tempo com você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te chamar de atualização de sistema, porque melhorou tudo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um cookie de navegador, porque eu não consigo te esquecer.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a gente fosse um duo de karaokê, eu desafinava de propósito pra te ouvir mais.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou bom de magia, mas você apareceu e sumiu com a minha distração.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele botão de like que eu aperto sem pensar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um tradutor, eu traduziria qualquer coisa só pra continuar conversando.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te oferecer um lugar na fila, mas você já parece ser a prioridade.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um modo escuro, porque deixa tudo mais agradável.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a conversa fosse um filme, eu pedia pra assistir a cena de novo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não entendo de economia, mas investir em você parece bom negócio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele atalho que eu uso todo dia.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um microfone, eu captava só a sua voz.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te chamar de notificação, mas aí eu nunca silenciaria.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um controle de volume, porque deixa tudo no nível certo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a gente fosse um grupo de WhatsApp, eu deixava o silencioso desligado.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não sou bom de jardinagem, mas você floresceu no meio da minha rotina.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele tutorial que eu assisto mais de uma vez.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse um calendário, eu marcava todos os dias de te ver em vermelho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia te oferecer um guarda-sol, mas você já parece ser a sombra boa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você deve ser um modo avião, porque desliga o resto do mundo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a conversa fosse um podcast, eu colocava em velocidade 0.75 pra durar mais.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu não entendo de design, mas você combina com qualquer fundo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo aquele café que resolve até segunda-feira.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se você fosse uma função, eu te chamaria todo dia sem medo de stack overflow.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um ponto de equilíbrio, porque estabilizou o meu sistema.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te comparar a um algoritmo eficiente, mas aí todo mundo ia querer te otimizar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um par ordenado, eu seria o x e você o y que completa o gráfico.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um buffer infinito: eu nunca me canso de processar a sua presença.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu fosse um debugger, eu parava em todos os breakpoints só pra te observar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é tipo uma constante universal: aparece e muda o valor de tudo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de machine learning pra saber que você é a melhor escolha.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a conversa fosse um repositório, eu faria commit todos os dias.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um qubit, porque existe em mais de um estado ao mesmo tempo na minha cabeça.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te chamar de API bem documentada, porque tudo fica mais fácil com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um jogo de tabuleiro, eu sempre escolheria o caminho que te inclui.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um loop infinito de coisas boas.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de calculadora pra saber que a soma da gente dá certo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um código aberto, eu contribuiria todos os dias.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um vetor, porque tem direção e sentido no meu interesse.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te comparar a um cache hit, porque sempre que te vejo é sucesso.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um sistema de partículas, a atração gravitacional estaria alta.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um test case que sempre passa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de GPS pra saber que o caminho certo passa por você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse uma variável, eu te declararia como global na minha vida.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um logaritmo, porque transforma tudo em escala maior.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te chamar de save state perfeito.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a conversa fosse um protocolo, a gente teria conexão estável.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um número primo: único e indivisível na minha atenção.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de simulação pra saber que esse encontro dá certo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um frame rate, seria 60 fps de coisas boas.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um hash perfeito, porque não tem colisão com mais ninguém.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te comparar a um singleton: só existe uma de você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um grafo, a aresta entre a gente teria peso máximo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um exception handler: resolve tudo que eu não esperava.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de random seed pra saber que te encontrar não foi acaso.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um pixel, seria o que define a resolução do meu dia.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um closed form solution, porque resolve tudo de forma elegante.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te chamar de dependency essencial no meu package.json.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a conversa fosse um thread, eu nunca faria join pra não acabar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um número de Euler: aparece em lugares inesperados e importantes.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de unit test pra validar que gosto da sua companhia.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um shader, deixaria o mundo com mais luz.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um merge sem conflito.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te comparar a um heap bem organizado: tudo fica no lugar certo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um sistema de equações, a solução seria única e positiva.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um ping baixo: a resposta sempre chega rápido e boa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de version control pra saber que essa versão da gente é a melhor.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um bit, seria o mais significativo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um algoritmo guloso: sempre pega o melhor no momento.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te chamar de environment variable que muda tudo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a conversa fosse um socket, a conexão ficaria aberta.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um número de Fibonacci: cada aparição é maior que a anterior.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de profiler pra saber que meu tempo rende mais com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um container, eu faria deploy todo dia.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um sorted set: sempre no topo da minha lista.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te comparar a um float de precisão alta.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um jogo de cartas, eu sempre escolheria a expansão que te inclui.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você parece um checksum que valida o meu dia.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de regex pra encontrar o padrão bom em você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um namespace, eu nunca faria drop.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um process com prioridade máxima.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu ia te chamar de feature flag que eu nunca desligo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a conversa fosse um pipeline, o throughput seria alto.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é como uma porta: toda vez que te vejo eu quero entrar na sua vida.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um elevador, eu pararia em todos os andares só pra te ver subir.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um semáforo, porque quando te vejo eu fico vermelho.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te chamar de caderno, porque quero anotar tudo sobre você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a gente fosse um casal de sapatos, eu seria o esquerdo e você o direito.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma lâmpada: quando acende eu fico iluminado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou bom de rima, mas você é a razão do meu sorriso todo dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um guarda-chuva, eu te protegeria da chuva e do sol.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um relógio, porque cada minuto com você vale ouro.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te oferecer um banco, mas você já parece ser o assento perfeito.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a conversa fosse um ônibus, eu nunca desceria da linha.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma chave: abre todas as portas do meu interesse.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não entendo de plantas, mas você floresceu no meu coração.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um espelho, eu refletiria só o seu sorriso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um travesseiro, porque eu quero descansar perto de você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te chamar de calendário, porque cada dia com você é marcado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a gente fosse um casal de meias, nunca ficaria desemparelhado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma caneta: escreve coisas boas na minha história.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou bom de cozinha, mas você temperou o meu dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um farol, eu iluminaria só o seu caminho.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um botão de elevador: eu aperto e espero a sua chegada.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te oferecer um lugar no sofá, mas você já ocupa o espaço inteiro.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a conversa fosse uma escada, eu subiria todos os degraus.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma janela: deixa a luz entrar na minha rotina.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não entendo de música, mas você é a melodia que fica na cabeça.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um guarda-roupa, eu guardaria só as suas coisas.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um interruptor: liga o meu interesse.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te chamar de ponte, porque liga o meu mundo ao seu.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a gente fosse um casal de óculos, eu enxergaria melhor com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma cadeira: eu quero sentar e ficar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou bom de esportes, mas você marcou um gol no meu dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um ventilador, eu giraria só na sua direção.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um quadro: eu fico olhando e não me canso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te oferecer um cobertor, mas você já esquenta o ambiente.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a conversa fosse uma estrada, eu nunca viraria a esquina.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma xícara: eu quero encher de atenção.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não entendo de construção, mas você é o alicerce do meu sorriso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um poste, eu ficaria iluminando só a sua rua.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um envelope: eu quero abrir e descobrir tudo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te chamar de escada rolante, porque a gente só sobe juntos.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a gente fosse um casal de portas, eu nunca trancaria.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma lousa: eu quero escrever boas memórias.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou bom de matemática, mas você soma alegria no meu dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um chapéu, eu te protegeria do sol e da chuva.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um banco de praça: eu quero sentar e conversar horas.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te oferecer um mapa, mas você já é o destino.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a conversa fosse um livro, eu não passaria da primeira página.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma garrafa d'água: eu quero estar sempre perto.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não entendo de eletricidade, mas você deu choque no meu interesse.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um tapete, eu estaria sempre sob os seus pés.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um quadro de avisos: eu fico lendo tudo sobre você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te chamar de escada, porque cada degrau me aproxima.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a gente fosse um casal de janelas, a vista seria sempre boa.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma caneca: eu quero encher de conversa.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou bom de jardinagem, mas você plantou uma semente boa.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um espelho retrovisor, eu olharia pra trás só pra te ver.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você deve ser um botão de volume: aumenta o meu interesse.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia te oferecer um lugar na fila, mas você já é a prioridade máxima.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a conversa fosse um filme mudo, eu ainda assistiria até o fim.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você parece uma porta giratória: eu entro e não quero sair.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não planejei nada disso, mas conversar com você já virou o melhor momento do meu dia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem gente que passa anos procurando paz e encontra num sorriso calmo do outro lado da mesa.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quando você fala do que gosta, eu fico prestando atenção até nos detalhes que nem estavam na história.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Meu café da manhã favorito agora é imaginar uma conversa tranquila com você sem pressa de sair.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não sei explicar direito, só sei que o ambiente fica mais leve quando você chega.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Acho bonito o jeito simples como você cuida das coisas ao seu redor.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher um lugar pra ficar hoje, seria ouvindo você contar o que aconteceu na sua semana.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico pensando no seu jeito de rir mesmo quando o assunto nem é tão engraçado assim.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Às vezes o silêncio perto de você já diz mais do que um monte de frase bonita.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto muito de quem você é quando ninguém tá tentando impressionar ninguém.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Prometo que não é exagero: sua presença deixa qualquer dia comum bem mais fácil.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria ter mais tempo livre só pra te acompanhar nos planos mais bobos do fim de semana.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem uma calma muito rara no seu olhar que faz a gente esquecer a correria da rua.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Admiro a forma como você escuta de verdade, sem ficar esperando a sua vez de falar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se todo encontro fosse assim tão natural, ninguém teria medo de se aproximar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu sorrio sozinho lembrando de umas coisas simples que você disse ontem.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não precisa fazer esforço nenhum; já é ótimo só estar perto de você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Acho que eu levaria um bom tempo pra cansar de ouvir as suas histórias.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem um jeito muito genuíno de deixar as pessoas à vontade.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Meu plano ideal hoje é dividir uma sobremesa e falar sobre qualquer bobagem.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto da sensação de segurança que dá conversar com alguém tão transparente.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Até os dias chuvosos parecem ter outro clima quando eu sei que vou te ver.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você traz uma delicadeza que faz falta em tanta gente apressada por aí.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu facilmente trocaria uma noite inteira de barulho por uma conversa boa com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"É raro encontrar alguém que consiga ser engraçado e carinhoso ao mesmo tempo, sem forçar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico feliz só de saber que você tá bem quando manda mensagem no fim do dia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu jeito honesto de enxergar as coisas me faz querer ouvir ainda mais.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não é sobre fazer nada grandioso, é sobre curtir a companhia um do outro.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu guardo detalhes nossos na cabeça como quem guarda fotografia antiga.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem algo muito aconchegante na sua voz quando você fala devagar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria te mostrar aquela música e ver a sua reação logo no começo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de perceber como você trata bem quem tá servindo ou ajudando por perto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Estar com você me dá vontade de desacelerar e viver o momento presente.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não sei se é sorte, mas eu agradeço sempre que a gente acaba puxando assunto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem uma luz tranquila que não precisa competir com nada.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Acho que o melhor daqui pra frente é descobrir o que ainda não sabemos um do outro.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Mesmo quando você tá sério, dá pra ver o quanto você se importa com as coisas.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu não me canso de reparar nas pequenas manias que fazem o seu estilo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Com você, até um passeio sem rumo vira um programa que vale a pena.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto muito de como a conversa flui sem ninguém precisar fingir que sabe tudo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você me faz acreditar que vale a pena ir devagar e construir algo de verdade.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem um cuidado discreto no seu jeito que chama atenção sem fazer barulho.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse apertar pausa numa tarde boa, seria numa dessas com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Acho bonito o respeito que você tem pelo tempo e pelo espaço dos outros.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quando você manda um 'cheguei bem', eu já fico bem mais sossegado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"É muito bom ter alguém por perto com quem dá pra ser sincero sem medo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu gosto da leveza que você traz até pros assuntos mais sérios.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"A sua companhia tem um efeito calmante que eu não sei explicar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria dividir um pôr do sol contigo sem ninguém olhando o relógio.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem um jeito tão humano de lidar com os perrengues do dia a dia que dá vontade de admirar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico imaginando como seria uma viagem longa conversando sobre a vida inteira.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"A simplicidade do seu sorriso consegue mudar o tom de uma tarde inteira.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu me sinto muito à vontade pra falar o que penso quando tô contigo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Há uma ternura natural no seu jeito que conquista sem pedir licença.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se der vontade de sair pra tomar um sorvete qualquer dia desses, pode me chamar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de ver como você se anima com coisas simples, tipo comida boa ou música antiga.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"A sensação de estar perto de você lembra casa no fim de um dia cansativo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Você tem uma paciência que parece até faltar no resto do mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não importa o assunto, conversar com você sempre parece curto demais.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu só queria dizer que faz diferença ter alguém tão verdadeiro por perto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"O meteorologista disse que ia chover hoje, mas o único temporal que eu tô enfrentando é o seu charme.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô tentando agir naturalmente, mas meu cérebro já abriu três abas de fofoca sobre nós dois.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se simpatia pagasse boleto, você já tava aposentado numa rede em João Pessoa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Fui fazer dieta de atenção e falhei miseravelmente assim que você apareceu.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu horóscopo hoje dizia pra evitar decisões precipitadas, mas chamar você pra um café parece risco calculado.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Prometo que não vou contar pra ninguém que eu ensaiei esse 'oi' no espelho três vezes.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente podia dividir a conta daquela pizza e o crédito de ter salvado o meu tédio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô quase abrindo um boletim de ocorrência porque roubaram o meu foco no meio da sala.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se paciência fosse moeda, eu investia tudo esperando você responder mensagem.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou detetive, mas já tô investigando qual sabor de sorvete combina com o seu humor.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"O Wi-Fi pode até cair, mas o papo com você segura o sinal na moral.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Fui no mercado comprar só o básico e voltei pensando em como te convidar pra um lanche.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu nível de concentração hoje tá igual fritura de pastelaria: bonito por fora, mas desmanchando.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Aposto um pão de queijo que você sorri antes de terminar de ler isso aqui.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô me sentindo o próprio entregador de encomenda atrasada: cheguei cheio de boa vontade.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se carisma fosse imposto de renda, você ia cair na malha fina da elegância.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Decidi que meu novo hobby é tentar não rir quando eu tô tentando parecer sério perto de você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Até o meu despertador toca com menos animação do que eu quando vejo você online.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente combina tanto que até o algoritmo ia ficar com inveja da nossa sintonia.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Fui pedir um conselho pro meu gato e ele só olhou pra mim como quem diz: 'vai lá falar com a pessoa'.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu ganhasse um real toda vez que perco o fio da meada falando com você, já dava pra pagar a coxinha.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô treinando pra olimpíada de disfarçar olhares, mas hoje eu já fui desclassificado.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A vida tá cara, mas conversar com você continua saindo de graça e rendendo juros altos.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu plano era ser misterioso hoje, mas eu tropecei na própria empolgação de te ver.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se um dia inventarem curso superior de papo furado de qualidade, já pode me colocar de monitor.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô com tanta moral hoje que até o ônibus parou no ponto antes de eu levantar a mão.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente não precisa de roteiro, só de dois copos de suco e meia hora de fofoca honesta.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Confesso que minha postura ereta durou exatamente quatro segundos depois que você chegou.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se existir prêmio de melhor improvisação na vida real, eu tô disputando a vaga agora.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu senso de direção é péssimo, mas de alguma forma eu sempre acabo prestando atenção em você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô economizando energia o dia inteiro pra gastar tudo tentando te fazer rir.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Até o corretor ortográfico do meu celular já sabe o seu nome antes de eu digitar a terceira letra.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se o assunto acabar, a gente inventa um debate sério sobre qual é a melhor fruta do mundo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou mágico, mas faço o meu tédio sumir num passe de mágica toda vez que você aparece.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu nível de enrolação pra puxar assunto hoje tá digno de novela das nove.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Acho que o universo combinou de me testar colocando você bem no meu campo de visão.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se bom humor fosse vitamina, você já tinha resolvido minha deficiência anual numa tarde.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô quase cobrando aluguel pelo espaço que essa conversa tá ocupando na minha cabeça.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Prometo que o meu repertório de piadas ruins tem limite, mas hoje eu tô testando a sua paciência.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"O único problema de falar com você é que a hora passa mais rápido que promoção de passagem.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu ia fazer uma entrada triunfal, mas esqueci o que ia dizer assim que te vi.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se existir multa por excesso de simpatia, hoje eu já tô com a carteira suspensa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu cérebro mandou avisar que a produtividade foi de férias sem data de volta.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente podia fazer uma parceria: eu trago o assunto aleatório e você traz a risada.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Já que o café não deu conta de acordar meu foco hoje, talvez uma conversa boa resolva.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô me sentindo personagem secundário que ganhou fala importante no meio da cena.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a vergonha matasse, eu já tava reassistindo a minha própria vida em câmera lenta.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não tenho bola de cristal, mas chuto que um café com você hoje rende boas histórias.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu autocontrole diante de um doce é fraco, mas diante de uma boa conversa é inexistente.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"O trânsito tava parado, mas a minha vontade de puxar papo chegou na frente.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu pudesse dar 'ctrl + z' no meu nervosismo de agora, já tinha apertado.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente não assinou contrato nenhum, mas o clima já tá pedindo um segundo round de conversa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô tão distraído hoje que quase coloquei sal no café só de pensar em te chamar pra sair.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu saldo bancário chora, mas a minha empolgação pra trocar ideia com você tá no azul.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se existir campeonato de disfarçar sorriso, hoje eu levo prata porque o ouro tá difícil.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Fui tentar manter a pose de pessoa madura e falhei logo no primeiro 'e aí'.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Acho que o meu humor melhorou uns quarenta por cento só de te ver chegando.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou o Google, mas tô pronto pra pesquisar qualquer assunto só pra manter a conversa viva.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se o dia tá corrido, a gente faz uma pausa tática pra tomar um suco e rir de bobagem.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Já avisei meus neurônios que hoje o foco oficial é prestar atenção no que você diz.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu código não tem bug nenhum quando o assunto é tentar rodar um café contigo no fim da tarde.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um grafo, eu apostaria que existe um caminho curto e direto entre os nossos papos.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Até na dificuldade máxima eu não daria 'quit' de tentar entender o seu senso de humor.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A física diz que dois corpos não ocupam o mesmo lugar no espaço, mas nada impede a gente de dividir a mesma mesa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Parece que o meu cache guardou cada detalhe da nossa última conversa sem precisar de 'refresh'.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Em matemática discreta isso não faz sentido, mas na prática a sua presença muda o resultado da equação.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não preciso de 'cheat code' pra querer jogar co-op contigo naquela campanha longa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O algoritmo pode até recomendar mil coisas, mas nenhuma entrega tanta relevância quanto você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a vida tivesse 'save point', eu salvava exatamente no momento em que o papo fica bom.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A entropia do universo pode até aumentar, mas a organização dos meus pensamentos caiu pra zero perto de você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não é 'recursion', é só eu voltando no mesmo assunto porque gosto de ouvir você explicar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Mesmo com ping alto no cansaço do dia, minha conexão com uma boa conversa sua continua estável.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A tabela periódica tem cento e dezoito elementos, mas nenhum explica essa química de papo bom.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu faria 'commit' numa tarde inteira de tabuleiro ou videogame sem pedir 'rollback' depois.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Na teoria dos jogos, cooperar parece a melhor estratégia pra gente terminar essa partida rindo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O meu 'RAM' tá quase estourando com tanta referência de ficção científica que eu quero soltar hoje.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gravidade mantém os pés no chão, a curiosidade é o que me puxa pra perto da sua conversa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não precisa de 'patch' de atualização; o seu jeito autêntico já funciona em produção.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A gente podia testar uma hipótese simples: será que um café melhora ainda mais esse papo?",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Até o 'boss' final parece tranquilo quando eu tenho um parceiro bom de estratégia do lado.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O sistema operacional do meu humor reiniciou sozinho assim que eu vi a sua mensagem.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Em estatística isso seria um 'outlier' bem raro de encontrar por acaso.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não uso 'autofill', mas já completei na cabeça que um lanche contigo seria um ótimo plano.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A óptica explica a refração da luz, mas não explica por que você chama tanta atenção na sala.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o universo tá em expansão acelerada, o meu interesse por esse assunto tá no mesmo ritmo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não tem 'try-catch' que segure a exceção quando você começa a falar do seu livro favorito.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A gente não precisa de 'mod' nenhum pra deixar esse rolê bem mais divertido.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Na lógica proposicional, se você topa um café, então a tarde fica automaticamente melhor.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu 'cooldown' pra puxar assunto com você é bem menor do que deveria ser.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A astronomia mostra bilhões de estrelas, mas eu tô focado mesmo é no que você tá contando agora.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não é 'bruteforce', é só insistência educada pra descobrir qual é o seu jogo preferido.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O 'git log' da minha memória registra que os melhores papos recentes começaram com um 'oi'.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a energia se conserva, eu tô convertendo cansaço em empolgação só de conversar contigo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Até em modo 'hardcore' eu não desistiria de tentar ganhar essa discussão amigável sobre filmes.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A química orgânica é complexa, mas a sintonia de uma boa conversa às vezes acontece num instante.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não tem 'latency' nenhuma quando a gente fala sobre música, ciência ou besteira aleatória.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu daria 'merge' sem conflito numa ideia de ir comer algo depois da aula ou do trabalho.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A geometria diz que duas retas paralelas não se cruzam, mas a gente não é obrigado a seguir regra de plano.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu 'inventory' tá cheio de curiosidade e zero poção pra curar a timidez de agora.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o sinal tá forte, a gente não precisa de 'repeater' pra manter a conversa fluindo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A termodinâmica fala de troca de calor, mas eu só queria trocar uma ideia boa com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não é 'spam', é só uma notificação amigável de que eu tô afim de continuar esse papo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"No RPG da vida real, conversar bem com você dá bastante ponto de experiência.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A álgebra linear tem suas matrizes, mas o meu foco hoje tá alinhado num vetor só.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o 'build' deu certo de primeira, não mexe — vamos só aproveitar a conversa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A biologia explica a adaptação, e eu já tô me adaptando super bem ao seu ritmo de conversa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não precisa de 'hotkey' pra eu mudar de assunto e prestar atenção no que você acha.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O 'throughput' da minha cabeça aumenta muito quando o assunto é o que você tá planejando.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a probabilidade é baixa, ainda assim vale a pena rodar o experimento de te convidar pra um café.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A mecânica quântica tem suas incertezas, mas a certeza de que esse papo tá bom é grande.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu não uso 'macro' pra escrever mensagem, mas o meu dedo já sabe o caminho.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Em ciência de dados, esse encontro seria considerado um 'insight' bem valioso.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não tem 'lag' quando o assunto envolve viagem, tecnologia ou comida boa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o 'server' tá online, eu tô pronto pra entrar na sala e continuar a conversa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A matemática financeira não calcula o retorno de uma tarde boa conversando sem pressa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu 'framerate' cai quando eu tento fingir que não tô prestando atenção na sua história.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A eletromagnetismo tem polo positivo e negativo, e a gente tá achando o ponto de equilíbrio.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não precisa de 'debug' pra ver que a minha vontade de te chamar pra sair tá rodando liso.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o 'quest' é passar o tempo bem, fazer dupla contigo parece uma escolha sensata.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A ciência explica quase tudo, menos por que eu demorei tanto pra puxar esse assunto com você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Oi, sumido, o sol nasceu e lembrou que eu existo, então eu vim te avisar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você fosse um pão, seria um pão francês de ontem que ainda dá pra salvar na chapa.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Meu coração fez 'plim' igual micro-ondas quando a comida fica pronta.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tropecei no ar agora e a culpa é da gravidade que tá puxando minha vergonha.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você não é mapa, mas eu me perdi no corredor indo pro banheiro só de pensar em você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um mosquito, ia pousar na sua parede pra ouvir você falar 'alô'.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"A chuva caiu molhada hoje e eu pensei: nossa, igual água.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Meu nome é fulano, meu sobrenome é sem-graça, prazer.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você gosta de batata? Porque eu esqueci o que ia falar depois dessa pergunta.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a vida fosse um sanduíche, eu seria a alface que caiu no chão.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tava passando aqui e pensei em passar aqui de novo só pra ver se passava.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"O vento bateu na janela e sussurrou o seu nome, ou era só o portão rangendo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Não sou astrônomo, mas vi uma estrela hoje e ela parecia um poste aceso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você fosse um número, seria o sete, porque é o número que eu escolhi agora.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu fiz um poema pra você, mas esqueci a rima e sobrou só a frase.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Tô igual gelatina fora da geladeira: mole e sem saber o que fazer.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você tem um lápis? Porque eu perdi o meu no fundo da mochila.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se o meu amor fosse um carro, ele tava na oficina esperando peça.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Fui dar tchau pra alguém que não tava acenando pra mim e agora tô fingindo que coçava o cabelo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"A lua tá bonita hoje, ou é só o reflexo da lâmpada do poste mesmo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia fazer uma cantada boa, mas o roteiro foi levado pelo vento.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse uma fruta, seria uma banana esquecida no fundo da fruteira.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você já reparou que segunda-feira vem logo depois de domingo? Pois é.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Meu cérebro deu 'beep' e desligou no meio dessa frase.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Não sou poeta, mas rimo arroz com cuscuz e fico por aqui mesmo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se o destino fosse um ônibus, o meu deu prego na estrada.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu olhei pro céu, vi uma nuvem e pensei: parece um algodão meio cinza.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você tem hora? Porque o meu relógio parou ontem às três e quinze.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Fui tentar fazer pose e quase derrubei o copo d'água na mesa.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um cachorro, ia abanar o rabo mas ia esquecer pra quem.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"O clima tá meio esquisito hoje, tipo sopa quente num dia de calor.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu preparei um discurso inteiro na cabeça, mas ele evaporou.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você fosse uma música, ia tocar no volume baixo enquanto eu lavava louça.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Acho que eu errei o timing dessa cantada por uns três anos.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tô tão sem jeito que já tô rindo de nervoso antes de terminar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a vergonha fosse um esporte, eu já tinha ganhado medalha de participação.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você gosta de pastel? Porque eu lembrei que tô com fome.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu ia dizer algo profundo, mas só consegui dizer 'oi' com voz de taquara rachada.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um sapato, seria o esquerdo que perdeu o par na lavanderia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"O silêncio agora tá tão alto que dá pra ouvir o grilo passando.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tentei ser charmoso e só consegui parecer um pinguim confuso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a vida é uma festa, eu cheguei na hora de varrer o chão.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Não sou mágico, mas faço a graça sumir na mesma hora.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu abri a boca pra falar bonito e saiu um bocejo atrasado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você fosse um filme, seria aquele que a gente pausa pra ir buscar água.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Acho que esse 'oi' foi mais fraco que chá de camomila ralo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tava pensando numa coisa muito inteligente, mas esqueci o que era.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se o meu coração falasse, ele ia pedir licença antes de bater.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Fui mandar mensagem e quase mandei o sticker errado do cachorro chorando.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Não sei o que dizer agora, então vou só balançar a cabeça devagar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse uma planta, seria aquela samambaia que ninguém lembra de regar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"A minha cantada foi tão fraca que até o corretor teve dó.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu cheguei cheio de confiança e perdi ela no meio do caminho.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se o assunto acabasse agora, já tinha dado pra fazer um chá.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu pisquei rápido demais e esqueci o que tava olhando.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Não sou detetive, mas descobri que eu não sei flertar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se a graça fosse um doce, essa aqui veio sem açúcar nenhum.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tentei fazer uma piada e ela saiu meio amassada do bolso.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"O meu plano era impressionar, mas o plano pediu demissão.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Pronto, já falei a bobagem do dia e agora posso ir embora com dignidade.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Quando você ri, o meu dia inteiro melhora sem eu nem saber por quê.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu não sabia que dava pra sentir saudade de alguém que acabei de conhecer.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Qualquer lugar fica melhor quando você está por perto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse escolher como passar o domingo, seria do seu lado, sem fazer nada.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu jeito de ouvir os outros me fez querer te ouvir pelo resto da vida.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Tem gente que a gente conhece e esquece. Com você, eu já sei que não vai ser assim.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Um café e uma hora de conversa com você e eu já me sinto o cara mais sortudo do mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Cansei de fingir que não reparo em você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Aposto que o seu abraço é o lugar mais calmo do mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Nunca pensei que uma mensagem pudesse me fazer sorrir tanto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu queria muito te conhecer de verdade, com calma, sem pressa nenhuma.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Sua risada é o som que eu mais quero ouvir quando a semana pesa.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Pensei em mil jeitos de chegar em você, mas o mais sincero é dizer que você me encanta.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se a gente se encontrasse todo dia, acho que eu nunca ia me acostumar com o quanto você me faz bem.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de como o tempo passa diferente quando estou conversando contigo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria te levar pra ver o pôr do sol e ficar em silêncio do seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Toda vez que você aparece, meu coração faz uma festa que eu não consigo disfarçar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Sabe quando alguém chega e a vida parece fazer mais sentido? Foi assim com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Me pegou de surpresa o quanto eu penso em você durante o dia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não prometo o mundo, mas prometo cuidar de cada dia ao seu lado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Do seu lado, até segunda-feira parece mais leve.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu aceitaria um convite seu pra qualquer coisa, até pra ficar olhando a chuva cair.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Existe um tipo de paz que eu só encontro quando falo com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Ontem sonhei que a gente dançava na cozinha de madrugada, e acordei sorrindo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Posso te mandar bom dia todo dia só pra ver você sorrir?",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Admiro tanto a sua coragem de ser quem você é.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se me der uma chance, eu te mostro que gentileza também dá frio na barriga.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Desde que te conheci, as músicas de amor fazem muito mais sentido.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Guardaria cada conversa nossa numa caixinha, só pra reler quando a saudade apertar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Com você, até o silêncio é confortável.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quero ser a pessoa pra quem você conta como foi o seu dia.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"O melhor da vida são os encontros que a gente não planeja, e o nosso foi um deles.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Que tal a gente se encontrar e deixar o resto acontecer sozinho?",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Te observar de longe já estava difícil, então resolvi chegar mais perto.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"O mundo anda corrido, mas pra você eu sempre arrumo tempo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu cuidado com as pequenas coisas é o que mais me conquista.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria ser o motivo de você olhar o celular e sorrir.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Ainda bem que o destino deu um jeito da gente se cruzar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Sinto que com você posso ser leve, sem precisar de máscara.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se felicidade tem endereço, o meu agora leva o seu nome.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Não sei o que o futuro guarda, mas queria que você estivesse nele.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Acordei pensando em você e o dia já começou bonito.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quero aprender suas manias, seus gostos e a música que você canta no chuveiro.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Seu jeito de rir faz a gente esquecer o que estava pesando.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Fico imaginando a gente viajando sem destino, só com uma playlist boa e uma estrada.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Encontrar alguém que me entende sem eu precisar explicar muito: foi isso que senti com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se eu pudesse pedir um desejo, seria mais uma conversa longa com você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu me apego aos detalhes, e os seus já me ganharam.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Cheguei aqui sem jeito, mas com sinceridade: gostei muito de você.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Queria cozinhar pra você num domingo qualquer, mesmo que queime tudo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"A vida ficou mais colorida depois que o seu nome apareceu na minha tela.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Quando você some, o dia fica meio sem graça.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Eu apostaria em nós dois, mesmo sem saber o resultado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Gosto de saber que existe alguém como você neste mundo.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se a gente se der bem como eu imagino, vai ser o melhor acaso da minha vida.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"O brilho que você tem quando fala do que ama me deixou encantado.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Que tal um sorvete na praça e uma conversa sem hora pra acabar?",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Já fiz muitos planos que não deram certo, mas imaginar um com você dá vontade de tentar.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Nada de pressa: eu só queria ficar por perto e ver no que dá.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Se for pra se perder na vida, que seja na mesma direção que a sua.",
+    "categoria":"romântica"
+  },
+  {
+    "texto":"Me empresta seu celular? Esqueci de salvar seu número no meu.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é igual ao Pix: rápido, seguro e me deixou sem saldo de coragem.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Sou igual segunda-feira: cheguei sem convite, mas prometo melhorar com o tempo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se paixão fosse promoção, eu já estaria na fila às cinco da manhã.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não sou GPS, mas posso te levar pra jantar sem errar o caminho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a vida te der limões, eu levo o açúcar e a gente faz uma limonada juntos.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você parece o intervalo da aula: passei a manhã toda esperando você chegar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu coração é igual ônibus lotado: sempre cabe mais um sentimento quando você aparece.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Será que tem espaço na sua agenda? Prometo caber num cafezinho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você não é pão de queijo, mas me deixou querendo mais.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Procuro alguém pra dividir a pizza e a conta de luz. Topa um teste de convivência?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu celular está sem bateria, mas pra você eu tenho 100% de atenção.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu jurava que era forte, mas você me derrubou mais rápido que sinal de internet em dia de chuva.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo Wi-Fi sem senha: todo mundo quer se conectar, mas eu cheguei primeiro.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é um fenômeno raro: me fez esquecer o celular por cinco minutos.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Vamos dividir um açaí? Prometo pegar só a metade, mas a gente sabe que não vou.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu seria seu fã número um, mas já tem uma fila e eu cheguei atrasado.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Fiz um teste de personalidade e o resultado foi: precisa conhecer você melhor.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Matemática não é meu forte, mas sei que você mais eu dá no mínimo um bom papo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se a gente fosse filme da Sessão da Tarde, eu garanto que o final seria feliz.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Dizem que a primeira impressão é a que fica; então me dá uma segunda chance pra eu estragar a primeira.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Procuro um motivo pra largar o celular. Você se candidata?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu e você daríamos um ótimo casal de comercial de margarina: café da manhã, sol e muita tapioca.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você tem imposto de renda? Porque toda vez que te vejo, quero declarar meu interesse.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Minha mãe falou pra eu ser mais direto, então: bora tomar um sorvete?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é tipo fim de semana: eu fico contando os dias.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Até parei de procrastinar, mas só pra ficar procurando assunto pra falar com você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tem sobremesa por perto? Porque você é a melhor opção do cardápio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Desculpa se pareço calmo. Por dentro estou ensaiando esse oi desde ontem.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Prometo ser mais confiável que previsão do tempo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é a única coisa que me faz acordar sem apertar o soneca.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Já me chamaram de pão-duro, mas por você eu pago o café.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Não danço bem, mas se você me chamar pra um forró, aprendo a rodopiar rapidinho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente combina igual cuscuz e ovo: simples, bom e resolve o dia.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Tô em dúvida entre te chamar pra sair ou pedir delivery. Mas você tem menos taxa de entrega.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Desculpa a demora pra falar, é que eu tava ensaiando essa cantada há três dias.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Gosto de você mais do que de domingo sem despertador.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se você for resto de bolo, eu guardo na geladeira com carinho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu sabia que o dia ia ser bom: achei dinheiro no bolso e te encontrei na fila do café.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Quero ser o motivo do seu só mais cinco minutinhos de conversa.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é o tipo de notificação que eu nunca silencio.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é meu tipo de problema: daqueles que eu quero ficar tentando resolver.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Sou igual meu cachorro: se você me der atenção, já saio balançando o rabo de felicidade.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Seguro do carro eu já tenho. Agora preciso de um seguro contra me apaixonar por você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você sabe fazer brigadeiro? Porque eu sei lamber a panela, e acho que a gente combina.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Dizem que o amor é cego, mas eu só preciso dos óculos pra ler seu nome no celular.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Acho que a gente se encontrou por causa do trânsito: quase bati em você, mas foi de felicidade.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Posso até ser lento no WhatsApp, mas pra você eu respondo rapidinho.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Me dá uma dica? Como faço pra você me achar tão interessante quanto eu te acho?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Juro que não estou tentando te impressionar. Só vim ver se você ri das minhas piadas ruins.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"A gente ia dar tão certo que até meu gato ia aprovar.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"O que você tem de bom é que me faz esquecer a hora de ir embora.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Quer ser meu parceiro de maratona de série? Prometo não dar spoiler.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se eu fosse o Chaves, te chamava pra comer sanduíche de presunto comigo.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Dizem que o amor mora no coração, mas o meu mora na sua mensagem de bom dia.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Eu até tentei resistir, mas sou fraco igual dieta em dia de feijoada.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Meu horóscopo mandou puxar assunto com alguém hoje. Você é de que signo?",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é o bônus que eu não esperava no meio do expediente.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Só vim aqui porque a internet caiu e você é a única coisa interessante offline.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Se for pra errar a mensagem, que seja pra você.",
+    "categoria":"engraçada"
+  },
+  {
+    "texto":"Você é meu código favorito: quanto mais eu leio, menos entendo e mais quero continuar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A gente podia fazer um commit: nossa história merece uma versão estável.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se você fosse um loop infinito, eu nunca ia querer dar break.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Tenho a sensação de que a gente se encaixa que nem peça de Tetris.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Sua presença é uma constante: o resto do meu dia só varia em função dela.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Entre mim e você tem uma química que nem a tabela periódica explica.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Pelos meus cálculos, a chance de a gente dar certo é maior que a de um bug sumir sozinho.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Minha vida era um programa sem função main. Aí você chegou e deu a entrada.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Seria bom a gente se ver mais vezes: sua gravidade me puxa pra perto.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se amor fosse uma função, o seu nome seria o único argumento válido.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu te daria meu último ponto de vida no jogo só pra ver você sorrir.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Sua companhia é um save point: me dá paz depois de uma fase difícil.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O Pi é infinito, mas a minha vontade de te conhecer é ainda maior.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Sou o Mario correndo atrás de uma princesa em outro castelo: atravesso qualquer fase por você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Mesmo com erro 404, eu continuo te procurando.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você deve ser um balão de hélio: quando chega perto, eu flutuo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Somos tipo Git: se der conflito, a gente resolve com carinho.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O universo tem bilhões de galáxias, mas só em uma delas tinha você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Com você, meu entusiasmo cresce de forma exponencial.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu fosse um array, queria que o índice zero fosse você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Rodei vários testes e você passou em todos, inclusive no do coração.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A teoria das cordas é complicada, mas o que sinto por você é simples: gosto muito.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é o Easter egg que eu nunca esperava encontrar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse uma equação, seria a mais elegante da física.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Perdi pro último chefe, mas te encontrar foi a melhor recompensa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Tem um bug no meu coração e só você consegue depurar.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Sua mensagem chegou como upgrade de memória RAM: minha semana ficou bem mais rápida.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Não preciso de multiplayer, desde que o player dois seja você.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Aposto que você tem a resposta da minha dúvida existencial. Aceita jantar pra me explicar?",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O amor é um conjunto vazio até alguém como você entrar nele.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se o tempo é relativo, que seja bem longo quando eu estiver do seu lado.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu Wi-Fi tá fraco, mas a conexão que sinto com você é 5G.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"O Big Bang foi legal, mas a nossa conversa de ontem foi ainda mais explosiva.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu seria seu desenvolvedor pessoal pra sempre corrigir os bugs do seu dia.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você me faz querer pular de fase sem usar atalho.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a vida fosse RPG, eu te escolheria como companheiro de party em todas as missões.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A probabilidade de eu te esquecer tende a zero quando o tempo tende ao infinito.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você não é Python, mas me encantou pela clareza.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"A gente combina como Ctrl+C e Ctrl+V: um só faz sentido com o outro.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Eu até desligaria o modo avião só pra receber sua mensagem.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Pelo teorema do nosso encontro, a soma de nós dois é maior que cada parte.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu fosse um pixel, queria estar na tela que você olha.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Quero compilar uma história com você sem nenhum warning.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é a variável que torna a minha equação interessante.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Meu gráfico de felicidade teve um pico quando li o seu nome.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Que tal a gente fazer backup das nossas melhores conversas?",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Dizem que na física quântica partículas se conectam à distância; deve ser o que rola com a gente.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Jogar com você é o melhor co-op que já tive.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se amor fosse recursão, eu continuaria chamando você até o caso base chegar. Ou seja, nunca.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Prometo ser mais estável que a última versão do seu app favorito.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você é uma supernova no meio do meu dia comum.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Dizem que somos feitos de poeira de estrelas; pelo jeito a minha ficou mais perto da sua.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se eu pudesse editar a realidade, deixava a gente sempre no mesmo servidor.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Fiz um gráfico dos meus sorrisos desde que te conheci: a curva só sobe.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Como diria meu professor de física, a força entre nós dois é bem atrativa.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Em lógica, p implica q: se eu gosto de você, então quero te conhecer melhor.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Você me tirou do modo ocioso e me colocou em modo ativo.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Fiz um algoritmo pra te conquistar, mas ainda estou no primeiro passo: dizer oi.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Se a gente fosse um jogo, eu pagaria o preço cheio sem esperar promoção.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Que tal um café? Prometo que depois te explico por que a contagem começa no zero.",
+    "categoria":"nerd"
+  },
+  {
+    "texto":"Oi, tudo bem? Eu sou igual miojo: em três minutos já estou pronto pra gostar de você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Moça, você é o sol? Porque meu dia clareou.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou igual sorvete de limão: um pouco azedo, mas refrescante.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um sapo, pulava pra perto de você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você gosta de chuva? Porque eu estou pingando de vontade de te conhecer.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Sabia que você é igual lasanha? Dá vontade de repetir.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Seu nome é Brasília? Porque você é a capital do meu desejo de conversar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou o Papai Noel, mas queria ser o seu presente de Natal.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Tá com frio? É que meu coração está em modo ventilador por você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Perdão, mas eu sou seu fã número um, e minha mãe também.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Posso te chamar de açúcar? Porque minha vida ficou mais doce.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é bateria de celular? Porque me deixa em 100% e depois acaba.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Hoje eu tomei água, tomei café e agora estou tomando coragem de falar com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou tipo caneta sem tinta: só funciono do seu lado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Será que você é a Terra? Porque eu vivo girando em torno de você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou o ovo e você é a farinha: juntos a gente faz um bolo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você acredita em destino? Porque o meu é a sua conversa.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou o café e você é o leite: juntos somos um café com leite perfeito.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você fosse uma música, eu te colocava no repeat até acabar a bateria.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Meu amor por você é tipo conta de luz: chega todo mês e eu não sei como parar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é a minha hora do recreio: a melhor parte do dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Queria ser chaveiro pra abrir a porta do seu coração.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu não sou perfeito, mas tenho um carro velho e um coração novo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Quer jogar bola comigo? Digo, quer jogar conversa fora?",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Oi, me chamo Fulano e sou seu fã, mas só de longe.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou igual gás de cozinha: quando você me usa demais, acabo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você tem band-aid? É que eu me machuquei caindo de amores por você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Minha mãe diz que eu sou uma ótima pessoa, mas queria saber a sua opinião.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse presidente, a primeira lei seria: você sai comigo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é tipo pão quentinho: me chama de longe e eu vou.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou o hamster e você é a rodinha: não consigo parar de girar em torno de você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Posso pegar seu número emprestado? Prometo devolver depois do casamento.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é a única nota do meu boletim que eu queria ter tirado.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Sou igual meia perdida: só estou esperando você pra formar par.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Ei, você tem tempo? Quer perdê-lo comigo?",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou o Google Maps: te levo aonde você quiser, só não me peça pra desviar do trânsito.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Trouxe uma plantinha pra você porque meu amor por você está crescendo.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Posso te chamar de Netflix? Porque eu daria spoiler de tudo pra ficar com você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Será que meu coração é ônibus? Porque ele está sempre atrasado pra você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você merecia um poema meu, mas eu só sei escrever bilhete.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Hoje eu estou de bom humor, de banho tomado e disposto a te conhecer.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse fantasma, assombrava só você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Perdi a hora, o ônibus e a vergonha. Só falta perder você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Meu pai é jardineiro, e ele disse que você floresce na minha vida.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou tipo biscoito de polvilho: parece bobo, mas você não resiste.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Tá em dúvida? Eu sou opção A, B, C e D.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se eu fosse um disquete, te dava todo o meu espaço.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Oi, vim da Lua porque ouvi dizer que você é uma estrela.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu tô tentando ser descolado aqui, mas tá difícil. Me ajuda dizendo oi.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é uma questão de múltipla escolha: eu marco você em todas.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se o amor fosse comida, eu seria marmita: você me leva todo dia.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Moço, você é despertador? Porque eu acordei por você.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Meu cachorro disse que gosta de você, e ele raramente erra.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Eu sou o Patinho Feio: um dia viro cisne só pra te impressionar.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Tô nervoso, então vou falar rápido: oi, tudo bem, quer namorar? Brincadeira, quer um chiclete?",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Você é igual ao meu ventilador: sem você eu derreto no calor de dezembro.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Quer ser meu cinto de segurança? Porque eu quero te levar comigo em todas as viagens.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Fiz uma música pra você: lá lá lá lá. Pronto, ficou emocionado?",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Se você me der um oi, garanto que durmo feliz pelos próximos três dias.",
+    "categoria":"vergonhosa"
+  },
+  {
+    "texto":"Oi, eu sou o Zé, e o melhor da minha vida é saber que você existe. Falei bonito?",
+    "categoria":"vergonhosa"
+  }
+]
